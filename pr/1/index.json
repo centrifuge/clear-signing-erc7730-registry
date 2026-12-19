@@ -1,8 +1,37 @@
 {
   "indexVersion": 1,
   "pr": 1,
-  "updatedAt": "2026-12-19T11:37:05.768Z",
+  "updatedAt": "2026-12-19T11:49:50.496Z",
   "runs": [
+    {
+      "runId": 50483623371,
+      "runUrl": "https://github.com/centrifuge/clear-signing-erc7730-registry/actions/runs/50483623371",
+      "headSha": "709e6b7a1ccb9fcbc942b84043886d1ca1bf351a",
+      "startedAt": "2026-12-19T11:48:24Z",
+      "completedAt": "2026-12-19T11:49:27Z",
+      "generatedAt": "2026-12-19T11:49:50.162Z",
+      "schemaVersion": 1,
+      "summary": {
+        "descriptors": 3,
+        "missingTests": 0,
+        "cases": 89,
+        "byStatus": {
+          "rust-clear-signing": {
+            "pass": 89,
+            "fail": 0,
+            "error": 0,
+            "skipped": 0
+          },
+          "sourcify-ts-clear-signing": {
+            "pass": 89,
+            "fail": 0,
+            "error": 0,
+            "skipped": 0
+          }
+        },
+        "disagreements": 0
+      }
+    },
     {
       "runId": 50482474785,
       "runUrl": "https://github.com/centrifuge/clear-signing-erc7730-registry/actions/runs/50482474785",
